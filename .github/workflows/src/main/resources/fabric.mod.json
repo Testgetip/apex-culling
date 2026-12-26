@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "apexcull",
+  "version": "${version}",
+  "name": "ApexCull",
+  "description": "Advanced client-side frustum, rear-camera, occlusion, and underground cavity culling paired with configurable server/integrated-server mob radius throttling and freezing.",
+  "authors": [
+    "ApexCull Team"
+  ],
+  "contact": {
+    "homepage": "https://github.com/example/apexcull",
+    "sources": "https://github.com/example/apexcull"
+  },
+  "license": "MIT",
+  "icon": "assets/apexcull/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.apexcull.ApexCullMod"
+    ],
+    "client": [
+      "dev.apexcull.ApexCullClient"
+    ],
+    "modmenu": [
+      "dev.apexcull.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "apexcull.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*",
+    "iris": "*"
+  }
+}
